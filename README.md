@@ -16,6 +16,14 @@ You can download the latest binaries here from the GitHub release: <https://gith
 cargo install odbcsv
 ```
 
+### Install using cargo-binstall
+
+If you have [cargo-binstall](https://github.com/cargo-bins/cargo-binstall) installed, you can download a prebuilt binary instead of compiling from source:
+
+```shell
+cargo binstall odbcsv
+```
+
 ## Usage
 
 ### Querying an Microsoft SQL Database and storing the result in a file
